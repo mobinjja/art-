@@ -1,0 +1,31 @@
+* - img{
+  margin-left: 60px;
+  margin-right: 60px;
+}
+img{
+  margin-left: 20px;
+  margin-top: 40px;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 
+  5px 0 10px rgba(0, 0, 0, 0.641),  
+  -5px 0 10px rgba(0, 0, 0, 0.766), 
+  0 5px 10px rgba(0, 0, 0, 0.781),  
+  0 -5px 10px rgba(0, 0, 0, 0.681);;
+}
+.dodol {
+
+
+    margin-left: 60px;
+  margin-right: 60px;
+  text-align: center;
+  margin-top: 100px;
+  
+  background: #0000008a;
+
+}
+.gooz h1{
+  background: #000000ae;
+  color: aliceblue;
+  
+}
